@@ -1,0 +1,6 @@
+{
+  "name": "Ржавый Остров — PvP Выживание",
+  "description": "Иллюстрированный многопользовательский симулятор выживания в открытом мире для Android и ПК: добыча ресурсов, крафт, строительство баз, рейды и PvP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
